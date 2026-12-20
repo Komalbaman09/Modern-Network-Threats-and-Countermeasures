@@ -1,0 +1,50 @@
+15:56:20.638976 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [.], ack 223510147, win 16, options [nop,nop,TS val 1960331782 ecr 143300033], length 0
+15:56:20.638983 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [.], ack 1, win 16, options [nop,nop,TS val 1960331782 ecr 143300033], length 0
+15:56:20.642358 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [.], ack 121, win 16, options [nop,nop,TS val 1960331787 ecr 143300033], length 0
+15:56:20.647329 IP6 2404:6800:4000:1015::8b.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.61026: quic, protected
+15:56:21.054872 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.59569 > 2404:6800:4000:1025::bc.5228: Flags [.], ack 3124779501, win 2048, length 0
+15:56:21.136143 IP6 2404:6800:4000:1025::bc.5228 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.59569: Flags [.], ack 1, win 1046, options [nop,nop,TS val 3212508631 ecr 3729249840], length 0
+15:56:22.361663 IP 10.111.148.140.53951 > 13.67.9.5.443: Flags [.], ack 136136283, win 2048, length 0
+15:56:22.448657 IP 13.67.9.5.443 > 10.111.148.140.53951: Flags [.], ack 1, win 252, options [nop,nop,TS val 235683417 ecr 1305088286], length 0
+15:56:22.816005 IP 10.111.148.200.5353 > 224.0.0.251.5353: 1 [2q] PTR (QU)? _googlecast._tcp.local. PTR (QU)? _8E6C866D._sub._googlecast._tcp.local. (61)
+15:56:22.816008 IP6 fe80::48d5:c4ff:fef2:a8db.5353 > ff02::fb.5353: 1 [2q] PTR (QU)? _googlecast._tcp.local. PTR (QU)? _8E6C866D._sub._googlecast._tcp.local. (61)
+15:56:22.816011 IP 10.111.148.200.5353 > 224.0.0.251.5353: 1 [2q] PTR (QU)? _googlecast._tcp.local. PTR (QU)? _8E6C866D._sub._googlecast._tcp.local. (61)
+15:56:22.816013 IP6 fe80::48d5:c4ff:fef2:a8db.5353 > ff02::fb.5353: 1 [2q] PTR (QU)? _googlecast._tcp.local. PTR (QU)? _8E6C866D._sub._googlecast._tcp.local. (61)
+15:56:22.816015 IP 10.111.148.200.5353 > 224.0.0.251.5353: 1 [3q] PTR (QU)? _googlecast._tcp.local. PTR (QU)? _674A0243._sub._googlecast._tcp.local. PTR (QU)? _8E6C866D._sub._googlecast._tcp.local. (77)
+15:56:22.816018 IP6 fe80::48d5:c4ff:fef2:a8db.5353 > ff02::fb.5353: 1 [3q] PTR (QU)? _googlecast._tcp.local. PTR (QU)? _674A0243._sub._googlecast._tcp.local. PTR (QU)? _8E6C866D._sub._googlecast._tcp.local. (77)
+15:56:23.832371 IP 10.111.148.200.5353 > 224.0.0.251.5353: 2 [3q] PTR (QM)? _googlecast._tcp.local. PTR (QM)? _674A0243._sub._googlecast._tcp.local. PTR (QM)? _8E6C866D._sub._googlecast._tcp.local. (77)
+15:56:23.832374 IP6 fe80::48d5:c4ff:fef2:a8db.5353 > ff02::fb.5353: 2 [3q] PTR (QM)? _googlecast._tcp.local. PTR (QM)? _674A0243._sub._googlecast._tcp.local. PTR (QM)? _8E6C866D._sub._googlecast._tcp.local. (77)
+15:56:24.856360 IP 10.111.148.200.5353 > 224.0.0.251.5353: 3 [3q] PTR (QM)? _googlecast._tcp.local. PTR (QM)? _674A0243._sub._googlecast._tcp.local. PTR (QM)? _8E6C866D._sub._googlecast._tcp.local. (77)
+15:56:24.856364 IP6 fe80::48d5:c4ff:fef2:a8db.5353 > ff02::fb.5353: 3 [3q] PTR (QM)? _googlecast._tcp.local. PTR (QM)? _674A0243._sub._googlecast._tcp.local. PTR (QM)? _8E6C866D._sub._googlecast._tcp.local. (77)
+15:56:26.233769 IP 10.111.148.140.53953 > 74.151.238.137.443: Flags [.], ack 3114639801, win 2048, length 0
+15:56:26.595147 IP 74.151.238.137.443 > 10.111.148.140.53953: Flags [.], ack 1, win 16384, options [nop,nop,TS val 237971109 ecr 3253396312], length 0
+15:56:34.277808 IP6 2403:300:1369:0:3::1.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.60591: quic, protected
+15:56:35.606486 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [P.], seq 0:42, ack 121, win 16, options [nop,nop,TS val 1960346698 ecr 143300033], length 42
+15:56:35.606761 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434 > 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443: Flags [.], ack 42, win 2048, options [nop,nop,TS val 143315086 ecr 1960346698], length 0
+15:56:35.607099 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434 > 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443: Flags [P.], seq 121:149, ack 42, win 2048, options [nop,nop,TS val 143315087 ecr 1960346698], length 28
+15:56:35.607895 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434 > 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443: Flags [P.], seq 149:269, ack 42, win 2048, options [nop,nop,TS val 143315088 ecr 1960346698], length 120
+15:56:35.742839 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [.], ack 149, win 16, options [nop,nop,TS val 1960346848 ecr 143315087], length 0
+15:56:35.742847 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [.], ack 149, win 16, options [nop,nop,TS val 1960346848 ecr 143315087], length 0
+15:56:35.742849 IP 104.18.39.21.443 > 10.111.148.140.56411: Flags [P.], seq 3918964954:3918964978, ack 2953861214, win 18, options [nop,nop,TS val 2522214796 ecr 678336008], length 24
+15:56:35.742851 IP6 2606:4700:9a60:70fa:cede:0:b6d3:4cd4.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53434: Flags [.], ack 269, win 16, options [nop,nop,TS val 1960346857 ecr 143315088], length 0
+15:56:35.743156 IP 10.111.148.140.56411 > 104.18.39.21.443: Flags [.], ack 24, win 2048, options [nop,nop,TS val 678356041 ecr 2522214796], length 0
+15:56:35.743468 IP 10.111.148.140.56411 > 104.18.39.21.443: Flags [P.], seq 1:29, ack 24, win 2048, options [nop,nop,TS val 678356041 ecr 2522214796], length 28
+15:56:35.848951 IP 104.18.39.21.443 > 10.111.148.140.56411: Flags [.], ack 29, win 18, options [nop,nop,TS val 2522214937 ecr 678356041], length 0
+15:56:35.848958 IP 104.18.39.21.443 > 10.111.148.140.56411: Flags [.], ack 29, win 18, options [nop,nop,TS val 2522214937 ecr 678356041], length 0
+15:56:35.908856 IP6 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.50724: Flags [P.], seq 766428913:766428937, ack 1815670035, win 19, options [nop,nop,TS val 1550774966 ecr 307542117], length 24
+15:56:35.909077 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.50724 > 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50.443: Flags [.], ack 24, win 2048, options [nop,nop,TS val 307562107 ecr 1550774966], length 0
+15:56:35.909370 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.50724 > 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50.443: Flags [P.], seq 1:29, ack 24, win 2048, options [nop,nop,TS val 307562107 ecr 1550774966], length 28
+15:56:35.952751 IP6 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.50724: Flags [.], ack 29, win 19, options [nop,nop,TS val 1550775010 ecr 307562107], length 0
+15:56:36.428319 IP 104.18.39.21.443 > 10.111.148.140.51217: Flags [P.], seq 3273149224:3273149248, ack 2689430594, win 18, options [nop,nop,TS val 1880734591 ecr 3203223832], length 24
+15:56:36.428541 IP 10.111.148.140.51217 > 104.18.39.21.443: Flags [.], ack 24, win 2048, options [nop,nop,TS val 3203243875 ecr 1880734591], length 0
+15:56:36.428869 IP 10.111.148.140.51217 > 104.18.39.21.443: Flags [P.], seq 1:29, ack 24, win 2048, options [nop,nop,TS val 3203243876 ecr 1880734591], length 28
+15:56:36.494462 IP 104.18.39.21.443 > 10.111.148.140.51217: Flags [.], ack 29, win 18, options [nop,nop,TS val 1880734695 ecr 3203243876], length 0
+15:56:36.494465 IP 104.18.39.21.443 > 10.111.148.140.51217: Flags [.], ack 29, win 18, options [nop,nop,TS val 1880734695 ecr 3203243876], length 0
+15:56:38.798346 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53955 > 2603:1061:14:150::1.443: Flags [.], ack 748181166, win 2048, length 0
+15:56:38.962781 IP6 2603:1061:14:150::1.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.53955: Flags [.], ack 1, win 142, options [nop,nop,TS val 15236975 ecr 1880062785], length 0
+15:56:39.257786 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.54151 > 2a06:98c1:52::3.443: quic, protected
+15:56:39.257872 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.54151 > 2a06:98c1:52::3.443: quic, protected
+15:56:39.257948 IP6 2409:40f0:119e:2d36:55bc:6889:3d9:8782.54151 > 2a06:98c1:52::3.443: quic, protected
+15:56:39.406289 IP6 2a06:98c1:52::3.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.54151: quic, protected
+15:56:39.406294 IP6 2a06:98c1:52::3.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.54151: quic, protected
+15:56:39.406296 IP6 2a06:98c1:52::3.443 > 2409:40f0:119e:2d36:55bc:6889:3d9:8782.54151: quic, protected

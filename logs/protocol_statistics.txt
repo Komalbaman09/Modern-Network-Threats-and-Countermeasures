@@ -1,0 +1,19 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+frame                                    frames:50 bytes:5982
+  eth                                    frames:50 bytes:5982
+    ipv6                                 frames:31 bytes:4415
+      tcp                                frames:18 bytes:1766
+        tls                              frames:5 bytes:672
+      udp                                frames:13 bytes:2649
+        data                             frames:8 bytes:1986
+        mdns                             frames:5 bytes:663
+    ip                                   frames:19 bytes:1567
+      tcp                                frames:14 bytes:1004
+        tls                              frames:4 bytes:368
+      udp                                frames:5 bytes:563
+        mdns                             frames:5 bytes:563
+===================================================================

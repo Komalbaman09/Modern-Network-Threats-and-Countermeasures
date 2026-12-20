@@ -1,0 +1,44 @@
+Nmap version 7.993 ( https://nmap.org )
+Platform: arm-apple-darwin25.6.0
+Compiled with: nmap-liblua-5.4.9 openssl-4.1.1 libssh2-1.11.1 libz-1.2.12 libpcre2-10.49 nmap-libpcap-(64-bit nmap-libdnet-1.18.2 ipv6
+Compiled without:
+Available nsock engines: kqueue poll select
+TShark (Wireshark) 5.0.1 (Git commit 87e776871a80).
+
+Copyright 1998-2026 Gerald Combs <gerald@wireshark.org> and contributors.
+Licensed under the terms of the GNU General Public License (version 2 or later).
+This is free software; see the file named COPYING in the distribution. There is
+NO WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Compile-time info:
+ Bit width: 64-bit
+  Compiler: Clang 21.0.0 (clang-2100.4.1.1)
+      GLib: 2.90.3
+ With:
+  +Gcrypt 1.12.5              +LZ4 1.11.1
+  +GnuTLS 3.8.14 and PKCS#11  +MaxMind
+  +Kerberos (MIT)             +nghttp2 1.71.0
+  +libpcap                    +nghttp3 1.19.0
+  +libsmi 0.5.0               +PCRE2 10.49 2026-09-28
+  +libxml2 2.9.13             +zlib 1.2.12
+  +Lua 5.5.1                  +Zstandard 1.6.0
+ Without:
+  -brotli              -Snappy              -zlib-ng
+  -POSIX capabilities  -xxhash
+
+Runtime info:
+      OS: macOS 26.7, build 25G229 (Darwin 25.6.0)
+     CPU: Apple M1
+  Memory: 8192 MB of physical memory
+    GLib: 2.90.3
+  Locale: LC_TYPE=en_IN.UTF-8
+ Plugins: supported, 0 loaded
+ With:
+  +c-ares 1.34.9           +libsmi 0.5.0            +PCRE2 10.49 2026-09-28
+  +Gcrypt 1.12.5           +LZ4 1.11.1              +zlib 1.2.12
+  +GnuTLS 3.8.14           +nghttp2 1.71.0          +Zstandard 1.6.0
+  +libpcap 1.10.1          +nghttp3 1.20.0
+tcpdump version 4.99.1 -- Apple version 158
+libpcap version 1.10.1
+LibreSSL 3.3.6
+Python 3.15.3

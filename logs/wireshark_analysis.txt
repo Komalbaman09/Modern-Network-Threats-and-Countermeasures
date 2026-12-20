@@ -1,0 +1,50 @@
+    1   0.000000  2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 443 → 53434 [ACK] Seq=1 Ack=1 Win=16 Len=0 TSval=1960331782 TSecr=143300033
+    2   0.000007 0.000007 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 [TCP Dup ACK 1#1] 443 → 53434 [ACK] Seq=1 Ack=1 Win=16 Len=0 TSval=1960331782 TSecr=143300033
+    3   0.003382 0.003375 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 443 → 53434 [ACK] Seq=1 Ack=121 Win=16 Len=0 TSval=1960331787 TSecr=143300033
+    4   0.008353 0.004971 2404:6800:4000:1015::8b → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 UDP 85 443 → 61026 Len=23
+    5   0.415896 0.407543 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2404:6800:4000:1025::bc TCP 74 59569 → 5228 [ACK] Seq=1 Ack=1 Win=2048 Len=0
+    6   0.497167 0.081271 2404:6800:4000:1025::bc → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 [TCP ACKed unseen segment] 5228 → 59569 [ACK] Seq=1 Ack=2 Win=1046 Len=0 TSval=3212508631 TSecr=3729249840
+    7   1.722687 1.225520 10.111.148.140 → 13.67.9.5    TCP 54 53951 → 443 [ACK] Seq=1 Ack=1 Win=2048 Len=0
+    8   1.809681 0.086994    13.67.9.5 → 10.111.148.140 TCP 66 [TCP ACKed unseen segment] 443 → 53951 [ACK] Seq=1 Ack=2 Win=252 Len=0 TSval=235683417 TSecr=1305088286
+    9   2.177029 0.367348 10.111.148.200 → 224.0.0.251  MDNS 103 Standard query 0x0001 PTR _googlecast._tcp.local, "QU" question PTR _8E6C866D._sub._googlecast._tcp.local, "QU" question
+   10   2.177032 0.000003 fe80::48d5:c4ff:fef2:a8db → ff02::fb     MDNS 123 Standard query 0x0001 PTR _googlecast._tcp.local, "QU" question PTR _8E6C866D._sub._googlecast._tcp.local, "QU" question
+   11   2.177035 0.000003 10.111.148.200 → 224.0.0.251  MDNS 103 Standard query 0x0001 PTR _googlecast._tcp.local, "QU" question PTR _8E6C866D._sub._googlecast._tcp.local, "QU" question
+   12   2.177037 0.000002 fe80::48d5:c4ff:fef2:a8db → ff02::fb     MDNS 123 Standard query 0x0001 PTR _googlecast._tcp.local, "QU" question PTR _8E6C866D._sub._googlecast._tcp.local, "QU" question
+   13   2.177039 0.000002 10.111.148.200 → 224.0.0.251  MDNS 119 Standard query 0x0001 PTR _googlecast._tcp.local, "QU" question PTR _674A0243._sub._googlecast._tcp.local, "QU" question PTR _8E6C866D._sub._googlecast._tcp.local, "QU" question
+   14   2.177042 0.000003 fe80::48d5:c4ff:fef2:a8db → ff02::fb     MDNS 139 Standard query 0x0001 PTR _googlecast._tcp.local, "QU" question PTR _674A0243._sub._googlecast._tcp.local, "QU" question PTR _8E6C866D._sub._googlecast._tcp.local, "QU" question
+   15   3.193395 1.016353 10.111.148.200 → 224.0.0.251  MDNS 119 Standard query 0x0002 PTR _googlecast._tcp.local, "QM" question PTR _674A0243._sub._googlecast._tcp.local, "QM" question PTR _8E6C866D._sub._googlecast._tcp.local, "QM" question
+   16   3.193398 0.000003 fe80::48d5:c4ff:fef2:a8db → ff02::fb     MDNS 139 Standard query 0x0002 PTR _googlecast._tcp.local, "QM" question PTR _674A0243._sub._googlecast._tcp.local, "QM" question PTR _8E6C866D._sub._googlecast._tcp.local, "QM" question
+   17   4.217384 1.023986 10.111.148.200 → 224.0.0.251  MDNS 119 Standard query 0x0003 PTR _googlecast._tcp.local, "QM" question PTR _674A0243._sub._googlecast._tcp.local, "QM" question PTR _8E6C866D._sub._googlecast._tcp.local, "QM" question
+   18   4.217388 0.000004 fe80::48d5:c4ff:fef2:a8db → ff02::fb     MDNS 139 Standard query 0x0003 PTR _googlecast._tcp.local, "QM" question PTR _674A0243._sub._googlecast._tcp.local, "QM" question PTR _8E6C866D._sub._googlecast._tcp.local, "QM" question
+   19   5.594793 1.377405 10.111.148.140 → 74.151.238.137 TCP 54 53953 → 443 [ACK] Seq=1 Ack=1 Win=2048 Len=0
+   20   5.956171 0.361378 74.151.238.137 → 10.111.148.140 TCP 66 [TCP ACKed unseen segment] 443 → 53953 [ACK] Seq=1 Ack=2 Win=16384 Len=0 TSval=237971109 TSecr=3253396312
+   21  13.638832 7.682661 2403:300:1369:0:3::1 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 UDP 101 443 → 60591 Len=39
+   22  14.967510 1.328678 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TLSv1.2 128 Application Data
+   23  14.967785 0.000275 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 TCP 86 53434 → 443 [ACK] Seq=121 Ack=43 Win=2048 Len=0 TSval=143315086 TSecr=1960346698
+   24  14.968123 0.000338 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 TLSv1.2 114 Application Data
+   25  14.968919 0.000796 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 TLSv1.2 206 Application Data
+   26  15.103863 0.134944 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 443 → 53434 [ACK] Seq=43 Ack=149 Win=16 Len=0 TSval=1960346848 TSecr=143315087
+   27  15.103871 0.000008 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 [TCP Dup ACK 26#1] 443 → 53434 [ACK] Seq=43 Ack=149 Win=16 Len=0 TSval=1960346848 TSecr=143315087
+   28  15.103873 0.000002 104.18.39.21 → 10.111.148.140 TLSv1.2 90 Application Data
+   29  15.103875 0.000002 2606:4700:9a60:70fa:cede:0:b6d3:4cd4 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 443 → 53434 [ACK] Seq=43 Ack=269 Win=16 Len=0 TSval=1960346857 TSecr=143315088
+   30  15.104180 0.000305 10.111.148.140 → 104.18.39.21 TCP 66 56411 → 443 [ACK] Seq=1 Ack=25 Win=2048 Len=0 TSval=678356041 TSecr=2522214796
+   31  15.104492 0.000312 10.111.148.140 → 104.18.39.21 TLSv1.2 94 Application Data
+   32  15.209975 0.105483 104.18.39.21 → 10.111.148.140 TCP 66 443 → 56411 [ACK] Seq=25 Ack=29 Win=18 Len=0 TSval=2522214937 TSecr=678356041
+   33  15.209982 0.000007 104.18.39.21 → 10.111.148.140 TCP 66 [TCP Dup ACK 32#1] 443 → 56411 [ACK] Seq=25 Ack=29 Win=18 Len=0 TSval=2522214937 TSecr=678356041
+   34  15.269880 0.059898 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TLSv1.2 110 Application Data
+   35  15.270101 0.000221 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50 TCP 86 50724 → 443 [ACK] Seq=1 Ack=25 Win=2048 Len=0 TSval=307562107 TSecr=1550774966
+   36  15.270394 0.000293 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50 TLSv1.2 114 Application Data
+   37  15.313775 0.043381 2606:4700:99e1:d8b7:9ade:0:ccf5:ac50 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 443 → 50724 [ACK] Seq=25 Ack=29 Win=19 Len=0 TSval=1550775010 TSecr=307562107
+   38  15.789343 0.475568 104.18.39.21 → 10.111.148.140 TLSv1.2 90 Application Data
+   39  15.789565 0.000222 10.111.148.140 → 104.18.39.21 TCP 66 51217 → 443 [ACK] Seq=1 Ack=25 Win=2048 Len=0 TSval=3203243875 TSecr=1880734591
+   40  15.789893 0.000328 10.111.148.140 → 104.18.39.21 TLSv1.2 94 Application Data
+   41  15.855486 0.065593 104.18.39.21 → 10.111.148.140 TCP 66 443 → 51217 [ACK] Seq=25 Ack=29 Win=18 Len=0 TSval=1880734695 TSecr=3203243876
+   42  15.855489 0.000003 104.18.39.21 → 10.111.148.140 TCP 66 [TCP Dup ACK 41#1] 443 → 51217 [ACK] Seq=25 Ack=29 Win=18 Len=0 TSval=1880734695 TSecr=3203243876
+   43  18.159370 2.303881 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2603:1061:14:150::1 TCP 74 53955 → 443 [ACK] Seq=1 Ack=1 Win=2048 Len=0
+   44  18.323805 0.164435 2603:1061:14:150::1 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 TCP 86 [TCP ACKed unseen segment] 443 → 53955 [ACK] Seq=1 Ack=2 Win=142 Len=0 TSval=15236975 TSecr=1880062785
+   45  18.618810 0.295005 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2a06:98c1:52::3 UDP 327 54151 → 443 Len=265
+   46  18.618896 0.000086 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2a06:98c1:52::3 UDP 327 54151 → 443 Len=265
+   47  18.618972 0.000076 2409:40f0:119e:2d36:55bc:6889:3d9:8782 → 2a06:98c1:52::3 UDP 327 54151 → 443 Len=265
+   48  18.767313 0.148341 2a06:98c1:52::3 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 UDP 86 443 → 54151 Len=24
+   49  18.767318 0.000005 2a06:98c1:52::3 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 UDP 647 443 → 54151 Len=585
+   50  18.767320 0.000002 2a06:98c1:52::3 → 2409:40f0:119e:2d36:55bc:6889:3d9:8782 UDP 86 443 → 54151 Len=24

@@ -1,0 +1,3 @@
+Scenario,SYN Packets,SYN_ACK Packets,ACK Packets,Incomplete Handshakes,Incomplete Rate (%)
+Normal Traffic,20,19,19,1,5.0
+Simulated SYN Flood,500,15,3,497,99.4
